@@ -1,0 +1,75 @@
+2026-07-08 22:52:22 - Starting AsistenciaApplication using Java 21.0.11 with PID 13992 (C:\Users\tetri\OneDrive\Escritorio\final\Examen_full_stack_1-main\Examen_full_stack_1-main\asistencia\target\classes started by tetri in C:\Users\tetri\OneDrive\Escritorio\final\Examen_full_stack_1-main\Examen_full_stack_1-main\asistencia)
+2026-07-08 22:52:22 - Running with Spring Boot v4.0.7, Spring v7.0.8
+2026-07-08 22:52:22 - No active profile set, falling back to 1 default profile: "default"
+2026-07-08 22:52:23 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-08 22:52:23 - Finished Spring Data repository scanning in 103 ms. Found 1 JPA repository interface.
+2026-07-08 22:52:23 - BeanFactory id=bdbb20a5-8352-36c6-94c9-9a6c71929544
+2026-07-08 22:52:24 - Tomcat initialized with port 9004 (http)
+2026-07-08 22:52:24 - Starting service [Tomcat]
+2026-07-08 22:52:24 - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-08 22:52:24 - Root WebApplicationContext: initialization completed in 2091 ms
+2026-07-08 22:52:24 - HikariPool-1 - Starting...
+2026-07-08 22:52:24 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2213854b
+2026-07-08 22:52:24 - HikariPool-1 - Start completed.
+2026-07-08 22:52:24 - Database: jdbc:mysql://localhost:3316/asistencia (MySQL 8.0)
+2026-07-08 22:52:25 - Successfully validated 1 migration (execution time 00:00.034s)
+2026-07-08 22:52:25 - Current version of schema `asistencia`: 1
+2026-07-08 22:52:25 - Schema `asistencia` is up to date. No migration necessary.
+2026-07-08 22:52:25 - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-08 22:52:25 - HHH000001: Hibernate ORM core version 7.2.19.Final
+2026-07-08 22:52:25 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-08 22:52:25 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-08 22:52:25 - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3316/asistencia]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: asistencia/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-08 22:52:26 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-08 22:52:26 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-08 22:52:26 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-08 22:52:26 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-08 22:52:26 - 
+
+Using generated security password: ef99c11a-59d2-4fdf-98fa-8efb4e7351bc
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-07-08 22:52:26 - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-07-08 22:52:27 - Eureka HTTP Client uses RestClient.
+2026-07-08 22:52:27 - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-08 22:52:27 - Exposing 2 endpoints beneath base path '/actuator'
+2026-07-08 22:52:27 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-08 22:52:27 - Initializing Servlet 'dispatcherServlet'
+2026-07-08 22:52:27 - Completed initialization in 2 ms
+2026-07-08 22:52:27 - Setting initial instance status as: STARTING
+2026-07-08 22:52:27 - Initializing Eureka in region us-east-1
+2026-07-08 22:52:27 - Resolving eureka endpoints via configuration
+2026-07-08 22:52:27 - Disable delta property : false
+2026-07-08 22:52:27 - Single vip registry refresh property : null
+2026-07-08 22:52:27 - Force full registry fetch : false
+2026-07-08 22:52:27 - Application is null : false
+2026-07-08 22:52:27 - Registered Applications size is zero : true
+2026-07-08 22:52:27 - Application version is -1: true
+2026-07-08 22:52:27 - Getting all instance registry info from the eureka server
+2026-07-08 22:52:28 - The response status is 200
+2026-07-08 22:52:28 - Starting heartbeat executor: renew interval is: 30
+2026-07-08 22:52:28 - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-08 22:52:28 - Discovery Client initialized at timestamp 1783565548077 with initial instances count: 2
+2026-07-08 22:52:28 - Registering application ASISTENCIA with eureka with status UP
+2026-07-08 22:52:28 - Saw local status change event StatusChangeEvent [timestamp=1783565548081, current=UP, previous=STARTING]
+2026-07-08 22:52:28 - DiscoveryClient_ASISTENCIA/host.docker.internal:asistencia:9004: registering service...
+2026-07-08 22:52:28 - Tomcat started on port 9004 (http) with context path '/'
+2026-07-08 22:52:28 - Updating port to 9004
+2026-07-08 22:52:28 - DiscoveryClient_ASISTENCIA/host.docker.internal:asistencia:9004 - registration status: 204
+2026-07-08 22:52:28 - Started AsistenciaApplication in 6.527 seconds (process running for 7.272)
+2026-07-08 22:52:28 - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-07-08 22:52:28 - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-07-08 22:57:27 - Resolving eureka endpoints via configuration
+2026-07-08 23:01:20 - Init duration for springdoc-openapi is: 120 ms
